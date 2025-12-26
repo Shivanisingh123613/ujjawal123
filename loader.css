@@ -1,0 +1,26 @@
+ .circle {
+     height: 200px;
+     width: 200px;
+     border: 16px solid#f3f3f3;
+     border-top: 16px solid goldenrod;
+     animation: spin 2s linear infinite;
+     border-radius: 50%;
+ }
+ 
+ .inner {
+     height: 100px;
+     width: 100px;
+     border: 16px solid#f3f3f3;
+     border-top: 16px goldenrod;
+     animation: spin 2s linear infinite;
+     border-radius: 50%;
+ }
+ 
+ @keyframes spin {
+     0% {
+         transform: rotate(0deg);
+     }
+     100% {
+         transform: rotate(360deg);
+     }
+ }

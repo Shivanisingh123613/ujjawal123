@@ -1,0 +1,26 @@
+.outdoor {
+    height: 400px;
+    width: 400px;
+    border: 2px solid lightseagreen;
+    background-color: white;
+    border-radius: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.indoor {
+    height: 100px;
+    width: 100px;
+    background-color: grey;
+    border: solid black;
+    border-radius: 15px;
+    font-size: 20px;
+    text-align: center;
+    box-shadow: 2px 2px 10px rgb(237, 8, 46);
+}
+
+.indoor:hover {
+    background-color: palevioletred;
+}
